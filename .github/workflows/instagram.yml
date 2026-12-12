@@ -18,7 +18,12 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
-          curl -sf "https://graph.instagram.com/me/media?fields=id,caption,media_type,media_url,thumbnail_url,permalink&limit=6&access_token=${IG_TOKEN}" -o feed.json
+          curl -sSf "https://graph.instagram.com/me/media?fields=id,caption,media_type,media_url,thumbnail_url,permalink&limit=6&access_token=${IG_TOKEN}" -o raw.json
+          # data だけ残す(paging にトークンが入ってるので捨てる)
+          jq '{data: .data}' raw.json > feed.json
+          # 中身が空なら失敗扱いにして、feed.json を壊さない
+          jq -e '.data | length > 0' feed.json > /dev/null
+          rm raw.json
 
       - name: Commit if changed
         run: |
