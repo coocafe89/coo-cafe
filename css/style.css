@@ -541,6 +541,30 @@ footer {
         box-sizing: border-box;
     }
 
+        /* --- knitting（編み物の会） --- */
+    .knit {
+        padding: 40px 0;
+    }
+
+    .knit-inner {
+        flex-direction: column;
+        gap: 24px;
+        margin-left: 0;
+        max-width: 100%;
+        padding: 0 16px;
+    }
+
+    .knit-collage {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .knit-text {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px;
+    }
+
     /* --- shop（通販） --- */
     .shop {
         padding: 40px 16px;
