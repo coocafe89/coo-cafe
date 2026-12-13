@@ -206,6 +206,112 @@ button {
     cursor: pointer;
 }
 
+/* ===== knitting（編み物の会） ===== */
+.knit {
+    padding: 60px 0;
+}
+
+.knit-inner {
+    max-width: 95%;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    margin-left: 20px;
+}
+
+/* コラージュ：小さな写真を少し傾けて重ねる */
+.knit-collage {
+    position: relative;
+    width: 45%;
+    max-width: 500px;
+    aspect-ratio: 10 / 9;
+    flex-shrink: 0;
+}
+
+.knit-collage img {
+    position: absolute;
+    height: auto;
+    object-fit: cover;
+    border: 6px solid #fff;
+    border-radius: 2px;
+    box-shadow: 0 1px 5px rgba(90, 74, 66, 0.3);
+}
+
+.knit-collage img:nth-child(1) {
+    top: 0;
+    left: 2%;
+    width: 52%;
+    aspect-ratio: 1 / 1;
+    transform: rotate(-3deg);
+}
+
+.knit-collage img:nth-child(2) {
+    top: 30%;
+    left: 48%;
+    width: 48%;
+    aspect-ratio: 4 / 3;
+    transform: rotate(3deg);
+}
+
+.knit-collage img:nth-child(3) {
+    top: 53%;
+    left: 10%;
+    width: 42%;
+    aspect-ratio: 1 / 1;
+    transform: rotate(2.5deg);
+}
+
+/* 説明カード：縫い目のような点線で囲む */
+.knit-text {
+    width: 45%;
+    max-width: 500px;
+    background: #eee4d9;
+    padding: 28px;
+    border-radius: 10px;
+    outline: 2px dashed #c4a98f;
+    outline-offset: -10px;
+}
+
+.knit-text p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.knit-text h4 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.knit-info {
+    display: grid;
+    grid-template-columns: 5em 1fr;
+    gap: 6px 12px;
+    margin: 20px 0;
+}
+
+.knit-info dt {
+    font-weight: bold;
+}
+
+.knit-info dd {
+    margin: 0;
+}
+
+.knit-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: #9ec3d6;
+    color: #5a4a42;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.knit-btn:hover {
+    opacity: 0.85;
+}
+
 /* ===== shop（通販） ===== */
 .shop {
     text-align: center;
